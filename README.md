@@ -94,3 +94,7 @@ password=your_student_number
 - All user input is passed through `PreparedStatement` parameters — SQL injection is not possible.
 - Free-form SQL entry is never exposed in the interface.
 - Credentials are stored in a config file, not hard-coded.
+
+
+### Walkthrough Demo
+[Watch the F1 Database CLI Walkthrough Video](https://drive.google.com/file/d/1ZPukjSSZ4VVzXs-yadBZQ6OaL6wsHWYv/view?usp=sharing)
